@@ -12,6 +12,4 @@ company: 'Personal'
 showInProjects: true
 ---
 
-The random inspiration to make a portfolio just look unique came over me and i thought of making it to look like spotify, i tried my best by copying some of the UI elements like the player and the color scheme.
-
-It even has a secret admin panel where i could log in to add new projects and experiences.
+An earlier portfolio styled after Spotify, down to the player and colour scheme, with a custom Express and MongoDB backend for managing projects and experience.

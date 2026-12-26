@@ -11,4 +11,4 @@ company: 'Personal'
 showInProjects: true
 ---
 
-My first major full stack web app, This was my take on a google sheets poll which could be used for anonymous voting, quizzes with immediate scoring and timers.
+My first major full-stack web app: anonymous polls and quizzes with timers and instant scoring.

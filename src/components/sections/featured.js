@@ -322,6 +322,8 @@ const Featured = () => {
               tech
               github
               external
+              ios
+              android
             }
             html
           }
@@ -354,7 +356,8 @@ const Featured = () => {
         {featuredProjects &&
           featuredProjects.map(({ node }, i) => {
             const { frontmatter, html } = node;
-            const { external, title, tech, github, cover } = frontmatter;
+            const { external, title, tech, github, cover, ios, android } = frontmatter;
+            const mainLink = external || ios || android || github;
             const image = getImage(cover);
 
             return (
@@ -364,7 +367,7 @@ const Featured = () => {
                     <p className="project-overline">Featured Project</p>
 
                     <h3 className="project-title">
-                      <a href={external}>{title}</a>
+                      <a href={mainLink}>{title}</a>
                     </h3>
 
                     <div
@@ -391,12 +394,22 @@ const Featured = () => {
                           <Icon name="External" />
                         </a>
                       )}
+                      {ios && (
+                        <a href={ios} aria-label="Apple App Store Link">
+                          <Icon name="AppStore" />
+                        </a>
+                      )}
+                      {android && (
+                        <a href={android} aria-label="Google Play Store Link">
+                          <Icon name="PlayStore" />
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
 
                 <div className="project-image">
-                  <a href={external ? external : github ? github : '#'}>
+                  <a href={mainLink}>
                     <GatsbyImage image={image} alt={title} className="img" />
                   </a>
                 </div>

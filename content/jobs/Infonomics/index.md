@@ -1,10 +1,11 @@
 ---
-date: '2025-09-27'
-title: 'Customer Support Engineer'
-company: 'Infonomics Tech.'
+date: '2026-02-01'
+title: 'Application Support Engineer'
+company: 'Infonomics'
 location: 'Lagos, NG'
 range: 'February 2026 - Present'
-url: 'https://www.infonomicsng.com//'
+url: 'https://www.infonomicsng.com/'
 ---
 
-- Collaborated cross-functionally with engineering and support teams to develop, publish, and deploy the Invobridge platform, ensuring a smooth and reliable rollout to end users.
+- Support MTN Nigeria staff on ERP and order management platforms.
+- Resolved 300+ order and account issues, using SQL on Oracle databases to confirm root cause.

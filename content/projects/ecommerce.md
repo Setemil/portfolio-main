@@ -11,4 +11,4 @@ company: 'Future Interns'
 showInProjects: true
 ---
 
-You might be wondering why a mere e-commerce website is looking for here under 'noteworthy projects', but its noteworthy to me because this was built when i was first trying to understand full stack dev properly.
+An online store with a product catalogue and Cloudinary image hosting. One of the first projects where I brought a full stack together.

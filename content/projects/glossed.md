@@ -9,7 +9,7 @@ tech:
   - SheetBest
   - Vercel
 company: 'Personal'
-showInProjects: false
+showInProjects: true
 ---
 
-A Beautiful web app built for a lip brand business, integrating sheetbest api for showing the reviews gotten from a google sheet.
+A website for a lip care brand that shows customer reviews straight from a Google Sheet using the SheetBest API.

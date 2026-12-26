@@ -12,4 +12,4 @@ company: 'Personal'
 showInProjects: true
 ---
 
-I built a Classroom management system which was built from an inspiration of google classroom.
+A classroom management system inspired by Google Classroom.

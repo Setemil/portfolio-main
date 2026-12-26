@@ -12,4 +12,4 @@ company: 'School'
 showInProjects: true
 ---
 
-My university final year project which is an app built to help guide people in the technical space, providing external resources and structured roadmaps.
+My final-year university project: a guide for people starting out in tech, with structured roadmaps and curated resources.

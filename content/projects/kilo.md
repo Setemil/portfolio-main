@@ -9,7 +9,7 @@ tech:
   - FastAPI
   - Interswitch API
 company: 'Personal'
-showInProjects: true
+showInProjects: false
 ---
 
-A web app for built for users to be able to register smart meters and list extra energy gotten from their solar panels for sale to other users who would need quick and cheap electricity.
+A peer-to-peer marketplace where solar owners sell surplus electricity to nearby buyers. Built in a two-person team for the Enyata x Interswitch Hackathon: I built the React frontend and the FastAPI middleware, with payments verified on the server.

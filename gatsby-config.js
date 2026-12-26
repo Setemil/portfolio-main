@@ -4,8 +4,8 @@ module.exports = {
   siteMetadata: {
     title: 'Setemi Loye',
     description:
-      'Setemi Loye is a software engineer who specializes in building software-based solutions digital.',
-    siteUrl: 'https://setemil.com', // No trailing slash allowed!
+      'Setemi Loye is a full-stack software engineer building web and mobile apps with React, React Native, TypeScript and Node.js.',
+    siteUrl: 'https://setemi-portfolio.netlify.app', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@LoyeSetemi',
   },

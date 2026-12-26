@@ -126,16 +126,16 @@ const About = () => {
   }, []);
 
   const skills = [
-    'JavaScript (ES6+)',
     'TypeScript',
     'React',
-    'React Native',
-    'Express JS',
+    'React Native (Expo)',
     'Node.js',
-    'FastAPI',
-    'Git & Github',
+    'Express',
+    'GraphQL',
+    'PostgreSQL',
     'MongoDB',
-    'SQL',
+    'FastAPI',
+    'Stripe and Paystack',
   ];
 
   return (
@@ -146,15 +146,16 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! My name is Setemi and I enjoy creating things that live on the internet. My
-              interest in web development started back in 2017 when I met a friend who was making a
-              website for our secondary school at the time (JSS 3 student btw) and i was absolutely
-              blown away by the mere sight of what was happening.
+              Hello! I'm Setemi, a full-stack engineer who enjoys building things people use every
+              day. I got hooked on web development in 2017, when a friend in secondary school was
+              building our school's website and I was blown away watching it come together.
             </p>
 
             <p>
-              Ever since then I started learning and mastering frontend before moving on to full
-              stack web now i'm learning mobile development.
+              Since then I've gone from frontend to full-stack web and mobile. I've taken an event
+              app from its first build to the App Store and Google Play, sped up payment
+              confirmation for a vendor marketplace, and I now lead engineering at{' '}
+              <a href="https://rentrust.ng">RENTrust</a>, a rental platform for Nigeria.
             </p>
 
             <p>Here are a few technologies I've been working with recently:</p>

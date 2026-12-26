@@ -2,7 +2,7 @@
 date: '2025-09-20'
 title: 'Full-stack Developer'
 company: 'Future Interns'
-location: 'Boston, India'
+location: 'Remote'
 range: 'September 2025 - October 2025'
 url: 'https://www.futureinterns.com/'
 ---

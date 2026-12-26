@@ -1,5 +1,5 @@
 ---
-date: '1'
+date: '4'
 title: 'Kilo'
 cover: './demo.png'
 github: 'https://github.com/setemil/GridPay'
@@ -11,4 +11,4 @@ tech:
   - Interswitch API
 ---
 
-A web app for built for users to be able to register smart meters and list extra energy gotten from their solar panels for sale to other users who would need quick and cheap electricity.
+A peer-to-peer marketplace where solar owners sell surplus electricity to nearby buyers. Built in a two-person team for the Enyata x Interswitch Hackathon: I built the React frontend and the FastAPI middleware, with payments verified on the server.

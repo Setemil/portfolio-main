@@ -1,12 +1,12 @@
 ---
-date: '2025-10-27'
-title: 'Software Engineer'
+date: '2026-02-02'
+title: 'Full-Stack Software Engineer'
 company: 'Hago Africa'
-location: 'Victoria Island, LG'
-range: 'September 2025 - Present'
+location: 'Remote'
+range: 'September 2025 - October 2026'
 url: 'https://www.hago.africa/'
 ---
 
-- Engineered and delivered full-stack features across web and mobile platforms, contributing to a seamless cross-platform user experience.
-- Drove end-to-end development of the Special Services booking flow, architecting dynamic service creation screens for high-complexity categories (Cleaners, Pharmacies) that support granular service configuration and enriched listing details.
-- Collaborated closely with product and design teams to translate business requirements into scalable, production-ready solutions.
+- Built a signature-verified Paystack webhook that replaced 5-minute polling, cutting typical payment confirmation from about 10 minutes to under 1 minute.
+- Built inventory tracking for a vendor marketplace across the GraphQL backend and React Native app, including stock records.
+- Shipped jump-to-referenced-message in chat on web and mobile, loading older messages on demand.

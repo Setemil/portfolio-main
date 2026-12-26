@@ -12,4 +12,4 @@ company: 'Personal'
 showInProjects: true
 ---
 
-A side project and my personal take on anonymous message sending between pairs which works by a shareable link.
+A side project for sending anonymous messages through a shareable link.

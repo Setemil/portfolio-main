@@ -61,12 +61,12 @@ const Hero = () => {
 
   const one = <h1>Hi, my name is</h1>;
   const two = <h2 className="big-heading">Setemi Loye.</h2>;
-  const three = <h3 className="big-heading">I build software solutions.</h3>;
+  const three = <h3 className="big-heading">I build web and mobile apps.</h3>;
   const four = (
     <>
       <p>
-        I’m a software engineer specializing in building software based solutions and 
-        digital experiences.
+        I’m a full-stack software engineer building web and mobile apps with React, React Native,
+        TypeScript and Node.js.
       </p>
     </>
   );
